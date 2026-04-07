@@ -31,3 +31,5 @@ autosaves/
 *.pt
 *.onnx
 *.h5
+
+pandoc/
